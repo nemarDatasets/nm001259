@@ -1,325 +1,325 @@
-participant_id
-sub-001
-sub-002
-sub-003
-sub-004
-sub-005
-sub-006
-sub-007
-sub-008
-sub-009
-sub-010
-sub-011
-sub-012
-sub-013
-sub-014
-sub-015
-sub-016
-sub-017
-sub-018
-sub-019
-sub-021
-sub-022
-sub-023
-sub-024
-sub-025
-sub-026
-sub-027
-sub-028
-sub-029
-sub-030
-sub-031
-sub-032
-sub-033
-sub-034
-sub-035
-sub-036
-sub-037
-sub-038
-sub-039
-sub-040
-sub-041
-sub-042
-sub-043
-sub-044
-sub-045
-sub-046
-sub-047
-sub-048
-sub-049
-sub-050
-sub-051
-sub-052
-sub-053
-sub-054
-sub-055
-sub-056
-sub-057
-sub-058
-sub-059
-sub-060
-sub-061
-sub-062
-sub-063
-sub-064
-sub-065
-sub-066
-sub-067
-sub-068
-sub-069
-sub-070
-sub-071
-sub-072
-sub-073
-sub-074
-sub-075
-sub-076
-sub-077
-sub-078
-sub-079
-sub-080
-sub-081
-sub-082
-sub-083
-sub-084
-sub-085
-sub-086
-sub-087
-sub-088
-sub-089
-sub-090
-sub-091
-sub-092
-sub-093
-sub-094
-sub-095
-sub-096
-sub-097
-sub-098
-sub-099
-sub-100
-sub-101
-sub-102
-sub-103
-sub-104
-sub-105
-sub-106
-sub-107
-sub-108
-sub-109
-sub-110
-sub-112
-sub-113
-sub-114
-sub-115
-sub-116
-sub-117
-sub-118
-sub-119
-sub-120
-sub-121
-sub-122
-sub-123
-sub-124
-sub-125
-sub-126
-sub-127
-sub-128
-sub-129
-sub-130
-sub-131
-sub-132
-sub-133
-sub-134
-sub-135
-sub-136
-sub-137
-sub-138
-sub-139
-sub-140
-sub-141
-sub-142
-sub-143
-sub-144
-sub-145
-sub-146
-sub-147
-sub-148
-sub-149
-sub-150
-sub-151
-sub-152
-sub-153
-sub-154
-sub-155
-sub-156
-sub-157
-sub-158
-sub-159
-sub-160
-sub-161
-sub-162
-sub-163
-sub-164
-sub-165
-sub-166
-sub-167
-sub-168
-sub-169
-sub-170
-sub-171
-sub-172
-sub-173
-sub-174
-sub-175
-sub-176
-sub-177
-sub-178
-sub-179
-sub-180
-sub-181
-sub-182
-sub-183
-sub-184
-sub-185
-sub-186
-sub-187
-sub-188
-sub-189
-sub-190
-sub-191
-sub-192
-sub-193
-sub-194
-sub-195
-sub-196
-sub-197
-sub-198
-sub-199
-sub-200
-sub-201
-sub-202
-sub-203
-sub-204
-sub-205
-sub-206
-sub-207
-sub-208
-sub-209
-sub-210
-sub-211
-sub-212
-sub-213
-sub-214
-sub-215
-sub-216
-sub-217
-sub-218
-sub-219
-sub-220
-sub-221
-sub-222
-sub-223
-sub-224
-sub-225
-sub-226
-sub-227
-sub-228
-sub-229
-sub-230
-sub-231
-sub-232
-sub-233
-sub-234
-sub-235
-sub-236
-sub-237
-sub-238
-sub-239
-sub-240
-sub-241
-sub-242
-sub-244
-sub-245
-sub-246
-sub-247
-sub-248
-sub-249
-sub-250
-sub-251
-sub-252
-sub-253
-sub-254
-sub-255
-sub-256
-sub-257
-sub-258
-sub-259
-sub-260
-sub-261
-sub-262
-sub-263
-sub-264
-sub-265
-sub-266
-sub-267
-sub-268
-sub-269
-sub-270
-sub-271
-sub-272
-sub-273
-sub-274
-sub-275
-sub-276
-sub-277
-sub-278
-sub-279
-sub-280
-sub-281
-sub-282
-sub-283
-sub-284
-sub-285
-sub-286
-sub-287
-sub-288
-sub-289
-sub-290
-sub-291
-sub-292
-sub-293
-sub-294
-sub-295
-sub-296
-sub-297
-sub-298
-sub-299
-sub-300
-sub-301
-sub-302
-sub-303
-sub-304
-sub-305
-sub-306
-sub-307
-sub-308
-sub-309
-sub-310
-sub-311
-sub-312
-sub-313
-sub-314
-sub-315
-sub-316
-sub-317
-sub-318
-sub-319
-sub-320
-sub-321
-sub-322
-sub-323
-sub-324
-sub-325
-sub-326
-sub-500
+participant_id	source_participant
+sub-001	8
+sub-002	8
+sub-003	8
+sub-004	8
+sub-005	8
+sub-006	8
+sub-007	8
+sub-008	8
+sub-009	8
+sub-010	5
+sub-011	5
+sub-012	5
+sub-013	5
+sub-014	5
+sub-015	5
+sub-016	5
+sub-017	5
+sub-018	5
+sub-019	5
+sub-021	2
+sub-022	2
+sub-023	2
+sub-024	2
+sub-025	2
+sub-026	2
+sub-027	8
+sub-028	8
+sub-029	8
+sub-030	8
+sub-031	8
+sub-032	8
+sub-033	8
+sub-034	8
+sub-035	11
+sub-036	11
+sub-037	11
+sub-038	11
+sub-039	11
+sub-040	11
+sub-041	5
+sub-042	5
+sub-043	5
+sub-044	5
+sub-045	5
+sub-046	5
+sub-047	5
+sub-048	5
+sub-049	5
+sub-050	11
+sub-051	11
+sub-052	11
+sub-053	11
+sub-054	11
+sub-055	11
+sub-056	11
+sub-057	11
+sub-058	5
+sub-059	5
+sub-060	5
+sub-061	5
+sub-062	5
+sub-063	5
+sub-064	5
+sub-065	5
+sub-066	5
+sub-067	5
+sub-068	4
+sub-069	4
+sub-070	4
+sub-071	4
+sub-072	4
+sub-073	4
+sub-074	4
+sub-075	4
+sub-076	2
+sub-077	2
+sub-078	2
+sub-079	2
+sub-080	2
+sub-081	2
+sub-082	2
+sub-083	2
+sub-084	8
+sub-085	8
+sub-086	8
+sub-087	8
+sub-088	8
+sub-089	8
+sub-090	8
+sub-091	8
+sub-092	4
+sub-093	4
+sub-094	4
+sub-095	4
+sub-096	4
+sub-097	4
+sub-098	4
+sub-099	4
+sub-100	2
+sub-101	2
+sub-102	2
+sub-103	2
+sub-104	2
+sub-105	2
+sub-106	2
+sub-107	2
+sub-108	2
+sub-109	2
+sub-110	2
+sub-112	12
+sub-113	12
+sub-114	12
+sub-115	12
+sub-116	12
+sub-117	14
+sub-118	14
+sub-119	14
+sub-120	14
+sub-121	14
+sub-122	14
+sub-123	15
+sub-124	15
+sub-125	15
+sub-126	15
+sub-127	15
+sub-128	15
+sub-129	15
+sub-130	15
+sub-131	12
+sub-132	12
+sub-133	12
+sub-134	12
+sub-135	12
+sub-136	12
+sub-137	12
+sub-138	12
+sub-139	12
+sub-140	8
+sub-141	8
+sub-142	8
+sub-143	8
+sub-144	8
+sub-145	8
+sub-146	8
+sub-147	8
+sub-148	14
+sub-149	14
+sub-150	14
+sub-151	14
+sub-152	14
+sub-153	14
+sub-154	14
+sub-155	14
+sub-156	14
+sub-157	13
+sub-158	13
+sub-159	13
+sub-160	13
+sub-161	13
+sub-162	13
+sub-163	13
+sub-164	13
+sub-165	15
+sub-166	15
+sub-167	15
+sub-168	15
+sub-169	15
+sub-170	15
+sub-171	5
+sub-172	5
+sub-173	5
+sub-174	5
+sub-175	5
+sub-176	5
+sub-177	2
+sub-178	2
+sub-179	2
+sub-180	2
+sub-181	2
+sub-182	2
+sub-183	2
+sub-184	15
+sub-185	15
+sub-186	15
+sub-187	15
+sub-188	15
+sub-189	15
+sub-190	15
+sub-191	15
+sub-192	15
+sub-193	15
+sub-194	4
+sub-195	4
+sub-196	4
+sub-197	4
+sub-198	4
+sub-199	4
+sub-200	4
+sub-201	4
+sub-202	13
+sub-203	13
+sub-204	13
+sub-205	13
+sub-206	13
+sub-207	13
+sub-208	13
+sub-209	13
+sub-210	11
+sub-211	11
+sub-212	11
+sub-213	11
+sub-214	11
+sub-215	11
+sub-216	11
+sub-217	11
+sub-218	11
+sub-219	15
+sub-220	15
+sub-221	15
+sub-222	15
+sub-223	15
+sub-224	15
+sub-225	15
+sub-226	15
+sub-227	13
+sub-228	13
+sub-229	13
+sub-230	13
+sub-231	13
+sub-232	13
+sub-233	13
+sub-234	12
+sub-235	12
+sub-236	12
+sub-237	12
+sub-238	12
+sub-239	12
+sub-240	12
+sub-241	12
+sub-242	12
+sub-244	14
+sub-245	14
+sub-246	14
+sub-247	14
+sub-248	14
+sub-249	14
+sub-250	11
+sub-251	11
+sub-252	11
+sub-253	11
+sub-254	11
+sub-255	11
+sub-256	11
+sub-257	11
+sub-258	13
+sub-259	13
+sub-260	13
+sub-261	13
+sub-262	13
+sub-263	13
+sub-264	13
+sub-265	13
+sub-266	13
+sub-267	13
+sub-268	16
+sub-269	16
+sub-270	16
+sub-271	16
+sub-272	16
+sub-273	16
+sub-274	16
+sub-275	16
+sub-276	16
+sub-277	16
+sub-278	16
+sub-279	16
+sub-280	16
+sub-281	16
+sub-282	16
+sub-283	16
+sub-284	4
+sub-285	4
+sub-286	4
+sub-287	4
+sub-288	4
+sub-289	4
+sub-290	4
+sub-291	4
+sub-292	4
+sub-293	4
+sub-294	14
+sub-295	14
+sub-296	14
+sub-297	14
+sub-298	14
+sub-299	14
+sub-300	14
+sub-301	14
+sub-302	14
+sub-303	12
+sub-304	12
+sub-305	12
+sub-306	12
+sub-307	12
+sub-308	12
+sub-309	12
+sub-310	12
+sub-311	16
+sub-312	16
+sub-313	16
+sub-314	16
+sub-315	16
+sub-316	16
+sub-317	16
+sub-318	16
+sub-319	16
+sub-320	16
+sub-321	16
+sub-322	16
+sub-323	16
+sub-324	16
+sub-325	16
+sub-326	16
+sub-500	14

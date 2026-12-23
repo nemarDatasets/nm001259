@@ -1,5 +1,8 @@
 {
   "participant_id": {
     "Description": "Subject label taken from the upstream file or folder names"
+  },
+  "source_participant": {
+    "Description": "Participant the segment was recorded from: `Subject ID` of the Case ID in `Records.csv` of the source deposit (DREAM Noreika_DATA1, figshare 10.6084/m9.figshare.24058740.v1), also `S<n>` in the source file name"
   }
 }

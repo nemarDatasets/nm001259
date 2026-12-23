@@ -1,3 +1,7 @@
+1.0.7 2026-12-23
+  - participants.tsv: source_participant column, the participant of each segment (Records.csv `Subject ID`, 10 participants); described in participants.json and in a new README section (receipt in code/receipts).
+  - Version in dataset_description.json set to 1.0.7 (was 1.0.6).
+
 1.0.6 2026-12-19
   - Made 10 source participants vs 324 recording-level segment labels consistent across README.
 

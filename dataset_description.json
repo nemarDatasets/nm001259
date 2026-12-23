@@ -20,7 +20,7 @@
   "EthicsApprovals": [
     "The study protocol was approved by the Ethical Board of the University of Turku; all participants signed informed consent following the Declaration of Helsinki."
   ],
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "DatasetDOI": "10.82901/nemar.nm001259"
 }
